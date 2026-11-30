@@ -13,10 +13,10 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 
 | Category / Contest | Count |
 | :--- | :---: |
-| **Canadian Computing Competition (CCC)** | 2 |
+| **Canadian Computing Competition (CCC)** | 3 |
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
-| **Total Solved** | **4** |
+| **Total Solved** | **5** |
 
 ---
 
@@ -25,6 +25,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | Problem Code | Problem Name | Contest | Solution | Language |
 | :--- | :--- | :--- | :---: | :---: |
 | `aac3p1` | [Monkey Shopping](https://dmoj.ca/problem/aac3p1) | An Animal Contest 3 | [aac3p1_monkey_shopping.py](aac/aac3p1_monkey_shopping.py) | Python 3 |
+| `ccc18j3` | [Are we there yet?](https://dmoj.ca/problem/ccc18j3) | CCC '18 Junior | [ccc18j3_are_we_there_yet.py](ccc/ccc18j3_are_we_there_yet.py) | Python 3 |
 | `ccc25j1` | [Roller Coaster Ride](https://dmoj.ca/problem/ccc25j1) | CCC '25 Junior | [ccc25j1_roller_coaster_ride.py](ccc/ccc25j1_roller_coaster_ride.py) | Python 3 |
 | `ccc25j2` | [Donut Shop](https://dmoj.ca/problem/ccc25j2) | CCC '25 Junior | [ccc25j2_donut_shop.py](ccc/ccc25j2_donut_shop.py) | Python 3 |
 | `waterloo_f22_c` | Squaring the Triangle | Waterloo Local Fall 2022 | [waterloo_fall2022_c_squaring_the_triangle.py](waterloo/waterloo_fall2022_c_squaring_the_triangle.py) | Python 3 |
