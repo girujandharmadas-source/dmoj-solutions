@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate an auto-updating SVG bio card for DMOJ user SAE2CATCH."""
+"""Generate an auto-updating B&W SVG bio card for DMOJ user SAE2CATCH."""
 
 from __future__ import annotations
 
@@ -17,10 +17,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 TODO_PATH = REPO_ROOT / "todo" / "README.md"
 OUTPUT_SVG = REPO_ROOT / "assets" / "dmoj-bio-card.svg"
 
-CARD_WIDTH = 820
-PAD_X = 28
-MAX_X = CARD_WIDTH - PAD_X  # 792
+CARD_WIDTH = 720
 CCC_S12_TOTAL = 54
+FONT_SANS = "'Lato', 'Segoe UI', Arial, sans-serif"
+FONT_MONO = "'Consolas', 'Courier New', monospace"
 
 IGNORED_PREFIXES = ("todo/", "scripts/", "assets/", ".github/")
 
@@ -80,7 +80,7 @@ def normalize_category(heading: str) -> str:
     if "ccc senior" in lower:
         return "CCC Senior"
     if "physics" in lower or "simulation" in lower or "quantum" in lower:
-        return "Physics & Sim"
+        return "Physics & Simulation"
     if "geometry" in lower:
         return "Geometry"
     if "classic" in lower:
@@ -146,32 +146,27 @@ def sync_and_parse_todo(solved_codes: set[str]) -> list[tuple[str, list[str]]]:
     return [(cat, grouped[cat]) for cat in order if grouped[cat]]
 
 
-def layout_pills(
-    codes: list[str],
-    start_x: int,
-    start_y: int,
-    max_x: int = MAX_X,
-    pill_h: int = 22,
-    row_gap: int = 6,
-    col_gap: int = 6,
-) -> tuple[list[tuple[int, int, int, str]], int]:
-    """Compute (x, y, width, code) for monospace code pills wrapped within max_x."""
+def wrap_code_lines(label: str, codes: list[str], max_chars: int = 74) -> list[list[str]]:
+    """Pack comma-separated codes into wrapped lines within max_chars."""
     if not codes:
-        return [], start_y
+        return []
 
-    placements: list[tuple[int, int, int, str]] = []
-    x = start_x
-    y = start_y
+    lines: list[list[str]] = []
+    current: list[str] = []
+    prefix_len = len(label) + 1  # space after label on line 1
+
     for code in codes:
-        w = max(44, int(round(len(code) * 8.2 + 16)))
-        if x > start_x and x + w > max_x:
-            x = start_x
-            y += pill_h + row_gap
-        placements.append((x, y, w, code))
-        x += w + col_gap
+        candidate = ", ".join(current + [code])
+        limit = max_chars - prefix_len if not lines else max_chars
+        if current and len(candidate) > limit:
+            lines.append(current)
+            current = [code]
+        else:
+            current.append(code)
 
-    end_y = y + pill_h
-    return placements, end_y
+    if current:
+        lines.append(current)
+    return lines
 
 
 def build_svg(
@@ -182,213 +177,125 @@ def build_svg(
     other_cleared: list[str],
     todo_groups: list[tuple[str, list[str]]],
 ) -> str:
-    """Build a self-contained SVG card with dynamic height and clean wrapping."""
+    """Build a plain black-and-white SVG matching DMOJ's native profile UI."""
     s12_count = len(s12_cleared)
     s12_remaining = max(0, CCC_S12_TOTAL - s12_count)
-    pct = min(100.0, (s12_count / CCC_S12_TOTAL) * 100.0) if CCC_S12_TOTAL else 0.0
-    bar_track_w = CARD_WIDTH - (2 * PAD_X)  # 764
-    bar_fill_w = max(8, int(round(bar_track_w * (pct / 100.0)))) if s12_count > 0 else 0
-
+    line_h = 22
     parts: list[str] = []
+    y = 26
 
-    # --- Header (y = 22..84) ---
-    y_cursor = 44
-    parts.append(
-        f'<text x="{PAD_X}" y="{y_cursor}" fill="#f0f6fc" font-size="22" font-weight="700" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'{html.escape(USERNAME)}</text>'
-    )
-    parts.append(
-        f'<text x="{PAD_X + 122}" y="{y_cursor - 2}" fill="#8b949e" font-size="13" font-weight="500" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'DMOJ Live Progress &amp; Queue</text>'
-    )
-
-    # Right-aligned stat badges
-    solved_label = f"{total_solved} Solved"
-    pts_label = f"{perf_points:.1f} pp · {points:.1f} pts"
-    pts_w = max(126, int(round(len(pts_label) * 7.1 + 22)))
-    solved_w = max(86, int(round(len(solved_label) * 7.4 + 22)))
-    pts_x = MAX_X - pts_w
-    solved_x = pts_x - 8 - solved_w
-
-    parts.append(
-        f'<rect x="{solved_x}" y="24" width="{solved_w}" height="26" rx="6" '
-        f'fill="#122d22" stroke="#2ea043" stroke-width="1"/>'
-    )
-    parts.append(
-        f'<text x="{solved_x + solved_w / 2:.1f}" y="41" text-anchor="middle" fill="#56d364" '
-        f'font-size="12" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'{html.escape(solved_label)}</text>'
-    )
-    parts.append(
-        f'<rect x="{pts_x}" y="24" width="{pts_w}" height="26" rx="6" '
-        f'fill="#152336" stroke="#388bfd" stroke-width="1"/>'
-    )
-    parts.append(
-        f'<text x="{pts_x + pts_w / 2:.1f}" y="41" text-anchor="middle" fill="#79c0ff" '
-        f'font-size="12" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'{html.escape(pts_label)}</text>'
-    )
-
-    parts.append(
-        f'<text x="{PAD_X}" y="68" fill="#8b949e" font-size="12.5" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'Languages: C++20 (GCC) | Python 3  •  Focus: Competitive Programming, Math &amp; Physics Simulations</text>'
-    )
-    parts.append(
-        f'<line x1="{PAD_X}" y1="84" x2="{MAX_X}" y2="84" stroke="#30363d" stroke-width="1"/>'
-    )
-
-    # --- CCC Senior (S1 & S2) Progress (y = 104..166) ---
-    y_cursor = 106
-    parts.append(
-        f'<text x="{PAD_X}" y="{y_cursor}" fill="#e6edf3" font-size="13.5" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'CCC Senior (S1 &amp; S2) Grind</text>'
-    )
-    prog_text = f"{s12_count} / {CCC_S12_TOTAL} solved ({s12_remaining} remaining across 2000–2026)"
-    parts.append(
-        f'<text x="{MAX_X}" y="{y_cursor}" text-anchor="end" fill="#79c0ff" font-size="12.5" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'{html.escape(prog_text)}</text>'
-    )
-
-    bar_y = y_cursor + 10
-    parts.append(
-        f'<rect x="{PAD_X}" y="{bar_y}" width="{bar_track_w}" height="10" rx="5" fill="#21262d"/>'
-    )
-    if bar_fill_w > 0:
+    def add_heading(title: str) -> None:
+        nonlocal y
         parts.append(
-            f'<rect x="{PAD_X}" y="{bar_y}" width="{bar_fill_w}" height="10" rx="5" fill="url(#progGrad)"/>'
+            f'<text x="4" y="{y}" fill="#222222" font-size="18" font-weight="700" '
+            f'font-family="{FONT_SANS}">{html.escape(title)}</text>'
         )
-
-    parts.append(
-        f'<text x="{PAD_X}" y="{bar_y + 28}" fill="#8b949e" font-size="12" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'Targets: CCC Senior → CCO (In progress)  •  NOI Problem Archive (Planned / In progress)</text>'
-    )
-
-    y_cursor = bar_y + 42
-    parts.append(
-        f'<line x1="{PAD_X}" y1="{y_cursor}" x2="{MAX_X}" y2="{y_cursor}" stroke="#30363d" stroke-width="1"/>'
-    )
-
-    # --- Cleared Problems ---
-    y_cursor += 22
-    parts.append(
-        f'<text x="{PAD_X}" y="{y_cursor}" fill="#e6edf3" font-size="13.5" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'Cleared Problems ({total_solved})</text>'
-    )
-    y_cursor += 10
-
-    cleared_groups = [
-        ("CCC S1/S2", s12_cleared),
-        ("Other", other_cleared),
-    ]
-    label_col_w = 112
-    pill_start_x = PAD_X + label_col_w
-
-    for label, codes in cleared_groups:
-        if not codes:
-            continue
         parts.append(
-            f'<text x="{PAD_X}" y="{y_cursor + 15}" fill="#8b949e" font-size="12" font-weight="600" '
-            f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-            f'{html.escape(label)} ({len(codes)})</text>'
+            f'<line x1="4" y1="{y + 7}" x2="{CARD_WIDTH - 4}" y2="{y + 7}" '
+            f'stroke="#cccccc" stroke-width="1"/>'
         )
-        pills, end_y = layout_pills(codes, pill_start_x, y_cursor)
-        for px, py, pw, code in pills:
+        y += 28
+
+    def add_bullet(label: str, value: str, nested: bool = False) -> None:
+        nonlocal y
+        bx = 36 if nested else 16
+        tx = 50 if nested else 30
+        glyph = "◦" if nested else "•"
+        parts.append(
+            f'<text x="{bx}" y="{y}" fill="#333333" font-size="14" '
+            f'font-family="{FONT_SANS}">{glyph}</text>'
+        )
+        if label:
             parts.append(
-                f'<rect x="{px}" y="{py}" width="{pw}" height="22" rx="5" '
-                f'fill="#122d22" stroke="#238636" stroke-width="1"/>'
+                f'<text x="{tx}" y="{y}" fill="#333333" font-size="14" '
+                f'font-family="{FONT_SANS}">'
+                f'<tspan font-weight="700" fill="#222222">{html.escape(label)}</tspan> '
+                f'{html.escape(value)}</text>'
             )
+        else:
             parts.append(
-                f'<text x="{px + pw / 2:.1f}" y="{py + 15}" text-anchor="middle" fill="#7ee787" '
-                f'font-size="11.5" font-weight="600" '
-                f'font-family="\'Consolas\', \'Courier New\', monospace">'
-                f'{html.escape(code)}</text>'
+                f'<text x="{tx}" y="{y}" fill="#333333" font-size="14" '
+                f'font-family="{FONT_SANS}">{html.escape(value)}</text>'
             )
-        y_cursor = end_y + 8
+        y += line_h
 
-    y_cursor += 4
-    parts.append(
-        f'<line x1="{PAD_X}" y1="{y_cursor}" x2="{MAX_X}" y2="{y_cursor}" stroke="#30363d" stroke-width="1"/>'
+    def add_code_bullet(label: str, codes: list[str], nested: bool = False) -> None:
+        nonlocal y
+        bx = 36 if nested else 16
+        tx = 50 if nested else 30
+        glyph = "◦" if nested else "•"
+        wrapped = wrap_code_lines(label, codes, max_chars=70 if nested else 74)
+        parts.append(
+            f'<text x="{bx}" y="{y}" fill="#333333" font-size="14" '
+            f'font-family="{FONT_SANS}">{glyph}</text>'
+        )
+        if not wrapped:
+            parts.append(
+                f'<text x="{tx}" y="{y}" fill="#333333" font-size="14" '
+                f'font-family="{FONT_SANS}">'
+                f'<tspan font-weight="700" fill="#222222">{html.escape(label)}</tspan> None</text>'
+            )
+            y += line_h
+            return
+
+        for idx, chunk in enumerate(wrapped):
+            codes_str = ", ".join(chunk)
+            if idx < len(wrapped) - 1:
+                codes_str += ","
+            if idx == 0:
+                parts.append(
+                    f'<text x="{tx}" y="{y}" fill="#333333" font-size="14" '
+                    f'font-family="{FONT_SANS}">'
+                    f'<tspan font-weight="700" fill="#222222">{html.escape(label)}</tspan> '
+                    f'<tspan font-family="{FONT_MONO}" font-size="13" fill="#222222">'
+                    f'{html.escape(codes_str)}</tspan></text>'
+                )
+            else:
+                parts.append(
+                    f'<text x="{tx}" y="{y}" fill="#222222" font-size="13" '
+                    f'font-family="{FONT_MONO}">{html.escape(codes_str)}</text>'
+                )
+            y += line_h
+
+    # 1. About Me
+    add_heading("About Me")
+    add_bullet("Languages:", "C++20 (GCC) | Python 3")
+    add_bullet("GitHub:", "girujandharmadas-source")
+    add_bullet("Focus:", "Competitive programming, and math & physics simulations")
+    y += 10
+
+    # 2. Current Goals & Progress
+    add_heading("Current Goals & Progress")
+    add_bullet("Total Solved:", f"{total_solved} ({points:.1f} pts | {perf_points:.1f} pp)")
+    add_bullet(
+        "CCC Senior (S1 & S2):",
+        f"{s12_count} / {CCC_S12_TOTAL} solved ({s12_remaining} remaining across 2000–2026)",
     )
+    add_code_bullet("Cleared:", s12_cleared, nested=True)
+    add_code_bullet("Other Cleared:", other_cleared)
+    add_bullet("CCO (Canadian Computing Olympiad):", "In progress")
+    add_bullet("NOI (National Olympiad in Informatics):", "Planned / In progress")
+    y += 10
 
-    # --- To-Do Queue (Problem Codes Only) ---
-    total_todo = sum(len(codes) for _, codes in todo_groups)
-    y_cursor += 22
-    parts.append(
-        f'<text x="{PAD_X}" y="{y_cursor}" fill="#e6edf3" font-size="13.5" font-weight="600" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'To-Do Queue ({total_todo} Codes)</text>'
-    )
-    y_cursor += 10
+    # 3. Contest Targets
+    add_heading("Contest Targets")
+    add_bullet("", "CCC Senior --> CCO")
+    add_bullet("", "NOI problem archive grind")
+    y += 10
 
+    # 4. To-Do
+    add_heading("To-Do")
     if not todo_groups:
-        parts.append(
-            f'<text x="{PAD_X}" y="{y_cursor + 15}" fill="#7ee787" font-size="12.5" '
-            f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-            f'All queued problems solved!</text>'
-        )
-        y_cursor += 28
+        add_bullet("", "All queued problems solved!")
     else:
         for cat, codes in todo_groups:
-            parts.append(
-                f'<text x="{PAD_X}" y="{y_cursor + 15}" fill="#8b949e" font-size="12" font-weight="600" '
-                f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-                f'{html.escape(cat)} ({len(codes)})</text>'
-            )
-            pills, end_y = layout_pills(codes, pill_start_x, y_cursor)
-            for px, py, pw, code in pills:
-                parts.append(
-                    f'<rect x="{px}" y="{py}" width="{pw}" height="22" rx="5" '
-                    f'fill="#161b22" stroke="#30363d" stroke-width="1"/>'
-                )
-                parts.append(
-                    f'<text x="{px + pw / 2:.1f}" y="{py + 15}" text-anchor="middle" fill="#c9d1d9" '
-                    f'font-size="11.5" '
-                    f'font-family="\'Consolas\', \'Courier New\', monospace">'
-                    f'{html.escape(code)}</text>'
-                )
-            y_cursor = end_y + 8
+            add_code_bullet(f"{cat}:", codes)
 
-    # --- Footer ---
-    y_cursor += 4
-    parts.append(
-        f'<line x1="{PAD_X}" y1="{y_cursor}" x2="{MAX_X}" y2="{y_cursor}" stroke="#30363d" stroke-width="1"/>'
-    )
-    y_cursor += 20
-    parts.append(
-        f'<text x="{PAD_X}" y="{y_cursor}" fill="#6e7681" font-size="11.5" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'github.com/girujandharmadas-source/dmoj-solutions</text>'
-    )
-    parts.append(
-        f'<text x="{MAX_X}" y="{y_cursor}" text-anchor="end" fill="#6e7681" font-size="11.5" '
-        f'font-family="\'Segoe UI\', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">'
-        f'Auto-synced with DMOJ &amp; GitHub</text>'
-    )
-
-    card_height = y_cursor + 18
+    card_height = y + 4
     body = "\n  ".join(parts)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{card_height}" viewBox="0 0 {CARD_WIDTH} {card_height}" role="img" aria-label="SAE2CATCH DMOJ Bio Progress Card">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#388bfd"/>
-      <stop offset="100%" stop-color="#2ea043"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="{CARD_WIDTH - 1}" height="{card_height - 1}" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{card_height}" viewBox="0 0 {CARD_WIDTH} {card_height}" role="img" aria-label="SAE2CATCH DMOJ Bio">
+  <rect x="0" y="0" width="{CARD_WIDTH}" height="{card_height}" fill="#ffffff"/>
   {body}
 </svg>
 """
