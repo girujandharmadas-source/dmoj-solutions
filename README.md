@@ -35,6 +35,12 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 
 ---
 
+## 📌 To-Do Queue
+
+- [DMOJ To-Do Queue (30 Problems)](todo/README.md) — CCC Senior grind, physics/quantum simulations, and geometry problems.
+
+---
+
 ## 🛠️ Usage
 
 To run any solution locally with Python:
