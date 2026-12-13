@@ -313,7 +313,7 @@ def main() -> None:
 
     todo_groups = sync_and_parse_todo(solved_codes)
 
-    s12_pattern = re.compile(r"^ccc\d{2}s[12]$")
+    s12_pattern = re.compile(r"^ccc(?:0\d|1\d|2[0-6])s[12]$")
     s12_cleared = sorted(c for c in solved_codes if s12_pattern.match(c))
     other_cleared = sorted(c for c in solved_codes if not s12_pattern.match(c))
 

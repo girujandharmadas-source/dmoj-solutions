@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="568" viewBox="0 0 720 568" role="img" aria-label="SAE2CATCH DMOJ Bio">
-  <rect x="0" y="0" width="720" height="568" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="678" viewBox="0 0 720 678" role="img" aria-label="SAE2CATCH DMOJ Bio">
+  <rect x="0" y="0" width="720" height="678" fill="#ffffff"/>
   <text x="4" y="26" fill="#222222" font-size="18" font-weight="700" font-family="'Lato', 'Segoe UI', Arial, sans-serif">About Me</text>
   <line x1="4" y1="33" x2="716" y2="33" stroke="#cccccc" stroke-width="1"/>
   <text x="16" y="54" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
@@ -32,13 +32,18 @@
   <line x1="4" y1="389" x2="716" y2="389" stroke="#cccccc" stroke-width="1"/>
   <text x="16" y="410" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="410" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">CCC Senior:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc08s1, ccc12s1, ccc15s1, ccc15s2, ccc16s1, ccc17s1, ccc18s1,</tspan></text>
-  <text x="30" y="432" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc20s1, ccc24s1, ccc25s1</text>
-  <text x="16" y="454" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="454" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Physics &amp; Simulation:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc21j1, ccc11j2, dmopc14ce1p2, othscc3p1, bts17p3,</tspan></text>
-  <text x="30" y="476" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">gcj10r1aa, nccc1j5s3, ccc05s3, noi98p5, mcco19c2d1p2, ccc16s5</text>
-  <text x="16" y="498" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="498" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Geometry:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">sac22cc4jp2, mccc1j3, mcco19c2d2p1, geometry1, nccc2j4s2,</tspan></text>
-  <text x="30" y="520" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">mcco19c2d2p2, mcco19c1d2p3, aac3p7</text>
-  <text x="16" y="542" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="542" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Classic:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">dmopc15c6p5</tspan></text>
+  <text x="30" y="432" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc20s1, ccc24s1, ccc25s1, ccc00s1, ccc00s2, ccc01s1, ccc01s2, ccc02s1,</text>
+  <text x="30" y="454" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc02s2, ccc03s1, ccc03s2, ccc04s1, ccc04s2, ccc05s1, ccc05s2, ccc06s1,</text>
+  <text x="30" y="476" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc06s2, ccc07s2, ccc08s2, ccc09s1, ccc09s2, ccc10s1, ccc10s2, ccc11s1,</text>
+  <text x="30" y="498" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc12s2, ccc13s1, ccc13s2, ccc14s1, ccc14s2, ccc16s2, ccc17s2, ccc18s2,</text>
+  <text x="30" y="520" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc19s2, ccc20s2, ccc21s1, ccc21s2, ccc22s1, ccc22s2, ccc23s1, ccc23s2,</text>
+  <text x="30" y="542" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc24s2, ccc25s2, ccc26s1, ccc26s2</text>
+  <text x="16" y="564" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
+  <text x="30" y="564" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Physics &amp; Simulation:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc21j1, ccc11j2, dmopc14ce1p2, othscc3p1, bts17p3,</tspan></text>
+  <text x="30" y="586" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">gcj10r1aa, nccc1j5s3, ccc05s3, noi98p5, mcco19c2d1p2, ccc16s5</text>
+  <text x="16" y="608" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
+  <text x="30" y="608" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Geometry:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">sac22cc4jp2, mccc1j3, mcco19c2d2p1, geometry1, nccc2j4s2,</tspan></text>
+  <text x="30" y="630" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">mcco19c2d2p2, mcco19c1d2p3, aac3p7</text>
+  <text x="16" y="652" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
+  <text x="30" y="652" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Classic:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">dmopc15c6p5</tspan></text>
 </svg>
