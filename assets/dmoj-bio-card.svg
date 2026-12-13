@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="532" viewBox="0 0 820 532" role="img" aria-label="SAE2CATCH DMOJ Bio Progress Card">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#388bfd"/>
+      <stop offset="100%" stop-color="#2ea043"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="531" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="44" fill="#f0f6fc" font-size="22" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">SAE2CATCH</text>
+  <text x="150" y="42" fill="#8b949e" font-size="13" font-weight="500" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">DMOJ Live Progress &amp; Queue</text>
+  <rect x="548" y="24" width="86" height="26" rx="6" fill="#122d22" stroke="#2ea043" stroke-width="1"/>
+  <text x="591.0" y="41" text-anchor="middle" fill="#56d364" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">8 Solved</text>
+  <rect x="642" y="24" width="150" height="26" rx="6" fill="#152336" stroke="#388bfd" stroke-width="1"/>
+  <text x="717.0" y="41" text-anchor="middle" fill="#79c0ff" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">40.7 pp · 42.0 pts</text>
+  <text x="28" y="68" fill="#8b949e" font-size="12.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Languages: C++20 (GCC) | Python 3  •  Focus: Competitive Programming, Math &amp; Physics Simulations</text>
+  <line x1="28" y1="84" x2="792" y2="84" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="106" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">CCC Senior (S1 &amp; S2) Grind</text>
+  <text x="792" y="106" text-anchor="end" fill="#79c0ff" font-size="12.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">3 / 54 solved (51 remaining across 2000–2026)</text>
+  <rect x="28" y="116" width="764" height="10" rx="5" fill="#21262d"/>
+  <rect x="28" y="116" width="42" height="10" rx="5" fill="url(#progGrad)"/>
+  <text x="28" y="144" fill="#8b949e" font-size="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Targets: CCC Senior → CCO (In progress)  •  NOI Problem Archive (Planned / In progress)</text>
+  <line x1="28" y1="158" x2="792" y2="158" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="180" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Cleared Problems (8)</text>
+  <text x="28" y="205" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">CCC S1/S2 (3)</text>
+  <rect x="140" y="190" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="176.5" y="205" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc07s1</text>
+  <rect x="219" y="190" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="255.5" y="205" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc11s2</text>
+  <rect x="298" y="190" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="334.5" y="205" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc19s1</text>
+  <text x="28" y="235" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Other (5)</text>
+  <rect x="140" y="220" width="65" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="172.5" y="235" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">aac3p1</text>
+  <rect x="211" y="220" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="247.5" y="235" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc18j3</text>
+  <rect x="290" y="220" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="326.5" y="235" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc25j1</text>
+  <rect x="369" y="220" width="73" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="405.5" y="235" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">ccc25j2</text>
+  <rect x="448" y="220" width="131" height="22" rx="5" fill="#122d22" stroke="#238636" stroke-width="1"/>
+  <text x="513.5" y="235" text-anchor="middle" fill="#7ee787" font-size="11.5" font-weight="600" font-family="'Consolas', 'Courier New', monospace">waterloo2022fc</text>
+  <line x1="28" y1="254" x2="792" y2="254" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="276" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">To-Do Queue (30 Codes)</text>
+  <text x="28" y="301" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">CCC Senior (10)</text>
+  <rect x="140" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="176.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc08s1</text>
+  <rect x="219" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="255.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc12s1</text>
+  <rect x="298" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="334.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc15s1</text>
+  <rect x="377" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="413.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc15s2</text>
+  <rect x="456" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="492.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc16s1</text>
+  <rect x="535" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="571.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc17s1</text>
+  <rect x="614" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="650.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc18s1</text>
+  <rect x="693" y="286" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="729.5" y="301" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc20s1</text>
+  <rect x="140" y="314" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="176.5" y="329" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc24s1</text>
+  <rect x="219" y="314" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="255.5" y="329" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc25s1</text>
+  <text x="28" y="359" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Physics &amp; Sim (11)</text>
+  <rect x="140" y="344" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="176.5" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc21j1</text>
+  <rect x="219" y="344" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="255.5" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc11j2</text>
+  <rect x="298" y="344" width="114" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="355.0" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">dmopc14ce1p2</text>
+  <rect x="418" y="344" width="90" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="463.0" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">othscc3p1</text>
+  <rect x="514" y="344" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="550.5" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">bts17p3</text>
+  <rect x="593" y="344" width="90" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="638.0" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">gcj10r1aa</text>
+  <rect x="689" y="344" width="90" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="734.0" y="359" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">nccc1j5s3</text>
+  <rect x="140" y="372" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="176.5" y="387" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc05s3</text>
+  <rect x="219" y="372" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="255.5" y="387" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">noi98p5</text>
+  <rect x="298" y="372" width="114" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="355.0" y="387" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">mcco19c2d1p2</text>
+  <rect x="418" y="372" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="454.5" y="387" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">ccc16s5</text>
+  <text x="28" y="417" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Geometry (8)</text>
+  <rect x="140" y="402" width="106" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="193.0" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">sac22cc4jp2</text>
+  <rect x="252" y="402" width="73" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="288.5" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">mccc1j3</text>
+  <rect x="331" y="402" width="114" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="388.0" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">mcco19c2d2p1</text>
+  <rect x="451" y="402" width="90" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="496.0" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">geometry1</text>
+  <rect x="547" y="402" width="90" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="592.0" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">nccc2j4s2</text>
+  <rect x="643" y="402" width="114" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="700.0" y="417" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">mcco19c2d2p2</text>
+  <rect x="140" y="430" width="114" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="197.0" y="445" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">mcco19c1d2p3</text>
+  <rect x="260" y="430" width="65" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="292.5" y="445" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">aac3p7</text>
+  <text x="28" y="475" fill="#8b949e" font-size="12" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Classic (1)</text>
+  <rect x="140" y="460" width="106" height="22" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="193.0" y="475" text-anchor="middle" fill="#c9d1d9" font-size="11.5" font-family="'Consolas', 'Courier New', monospace">dmopc15c6p5</text>
+  <line x1="28" y1="494" x2="792" y2="494" stroke="#30363d" stroke-width="1"/>
+  <text x="28" y="514" fill="#6e7681" font-size="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">github.com/girujandharmadas-source/dmoj-solutions</text>
+  <text x="792" y="514" text-anchor="end" fill="#6e7681" font-size="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif">Auto-synced with DMOJ &amp; GitHub</text>
+</svg>

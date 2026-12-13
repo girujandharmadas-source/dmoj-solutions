@@ -1,0 +1,33 @@
+name: Update DMOJ Bio Card
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'assets/dmoj-bio-card.svg'
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate DMOJ Bio SVG Card
+        run: python scripts/generate_bio_card.py
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/dmoj-bio-card.svg todo/README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/dmoj-bio-card.svg todo/README.md
+            git commit -m "Auto-update DMOJ bio card"
+            git push
+          fi

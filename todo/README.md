@@ -1,5 +1,7 @@
 # 📌 DMOJ To-Do Queue (30 Problems)
 
+![DMOJ Progress & To-Do Card](../assets/dmoj-bio-card.svg)
+
 Unsolved problems queued for practice (excluding already-solved `ccc07s1` and `ccc19s1`).
 
 ---
