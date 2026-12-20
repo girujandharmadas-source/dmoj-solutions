@@ -79,7 +79,7 @@ Unsolved problems queued for practice (excluding already-solved `ccc07s1`, `ccc1
 - [ ] `sac22cc4jp2` — [SAC '22 Code Challenge 4 Junior P2 - Obligatory Geometry Problem](https://dmoj.ca/problem/sac22cc4jp2) | SAC Coding Challenge | 3p
 - [ ] `mccc1j3` — [Mock CCC '20 Contest 1 J3 - A Geometry Problem](https://dmoj.ca/problem/mccc1j3) | Mock CCC | 3p
 - [ ] `mcco19c2d2p1` — [Mock CCO '19 Contest 2 Problem 4 - A Geometry Problem](https://dmoj.ca/problem/mcco19c2d2p1) | Mock CCO | 5p
-- [ ] `geometry1` — [Troubling Triangles](https://dmoj.ca/problem/geometry1) | Uncategorized | 7p
+- [x] `geometry1` — [Troubling Triangles](https://dmoj.ca/problem/geometry1) | Uncategorized | 7p
 - [ ] `nccc2j4s2` — [Mock CCC '18 Contest 2 J4/S2 - A Geometry Problem](https://dmoj.ca/problem/nccc2j4s2) | Mock CCC | 7p
 - [ ] `mcco19c2d2p2` — [Mock CCO '19 Contest 2 Problem 5 - A Geometry Problem](https://dmoj.ca/problem/mcco19c2d2p2) | Mock CCO | 12p
 - [ ] `mcco19c1d2p3` — [Mock CCO '19 Contest 1 Problem 6 - A Geometry Problem](https://dmoj.ca/problem/mcco19c1d2p3) | Mock CCO | 15p
