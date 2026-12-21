@@ -11,13 +11,13 @@
   <text x="4" y="130" fill="#222222" font-size="18" font-weight="700" font-family="'Lato', 'Segoe UI', Arial, sans-serif">Current Goals &amp; Progress</text>
   <line x1="4" y1="137" x2="716" y2="137" stroke="#cccccc" stroke-width="1"/>
   <text x="16" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Total Solved:</tspan> 9 (49.0 pts | 46.8 pp)</text>
+  <text x="30" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Total Solved:</tspan> 10 (54.0 pts | 50.8 pp)</text>
   <text x="16" y="180" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="180" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">CCC Senior (S1 &amp; S2):</tspan> 3 / 54 solved (51 remaining across 2000–2026)</text>
   <text x="36" y="202" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">◦</text>
   <text x="50" y="202" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Cleared:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc07s1, ccc11s2, ccc19s1</tspan></text>
   <text x="16" y="224" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="224" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Other Cleared:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">aac3p1, ccc18j3, ccc25j1, ccc25j2, geometry1,</tspan></text>
+  <text x="30" y="224" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Other Cleared:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">aac3p1, ccc18j3, ccc25j1, ccc25j2, geometry1, othscc3p1,</tspan></text>
   <text x="30" y="246" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">waterloo2022fc</text>
   <text x="16" y="268" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="268" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">CCO (Canadian Computing Olympiad):</tspan> In progress</text>
@@ -40,8 +40,8 @@
   <text x="30" y="542" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc19s2, ccc20s2, ccc21s1, ccc21s2, ccc22s1, ccc22s2, ccc23s1, ccc23s2,</text>
   <text x="30" y="564" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc24s2, ccc25s2, ccc26s1, ccc26s2</text>
   <text x="16" y="586" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="586" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Physics &amp; Simulation:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc21j1, ccc11j2, dmopc14ce1p2, othscc3p1, bts17p3,</tspan></text>
-  <text x="30" y="608" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">gcj10r1aa, nccc1j5s3, ccc05s3, noi98p5, mcco19c2d1p2, ccc16s5</text>
+  <text x="30" y="586" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Physics &amp; Simulation:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc21j1, ccc11j2, dmopc14ce1p2, bts17p3, gcj10r1aa,</tspan></text>
+  <text x="30" y="608" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">nccc1j5s3, ccc05s3, noi98p5, mcco19c2d1p2, ccc16s5</text>
   <text x="16" y="630" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="630" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Geometry:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">sac22cc4jp2, mccc1j3, mcco19c2d2p1, nccc2j4s2, mcco19c2d2p2,</tspan></text>
   <text x="30" y="652" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">mcco19c1d2p3, aac3p7</text>

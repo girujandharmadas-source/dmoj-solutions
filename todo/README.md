@@ -65,7 +65,7 @@ Unsolved problems queued for practice (excluding already-solved `ccc07s1`, `ccc1
 - [ ] `ccc21j1` — [CCC '21 J1 - Boiling Water](https://dmoj.ca/problem/ccc21j1) | CCC | 3p
 - [ ] `ccc11j2` — [CCC '11 J2 - Who Has Seen The Wind](https://dmoj.ca/problem/ccc11j2) | CCC | 5p
 - [ ] `dmopc14ce1p2` — [DMOPC '14 Exam Time P2 - Physics Duel](https://dmoj.ca/problem/dmopc14ce1p2) | DMOPC | 5p
-- [ ] `othscc3p1` — [OTHS Coding Competition 3 (Mock CCC) S1 - The 5th Laboratory](https://dmoj.ca/problem/othscc3p1) | Mock CCC | 5p
+- [x] `othscc3p1` — [OTHS Coding Competition 3 (Mock CCC) S1 - The 5th Laboratory](https://dmoj.ca/problem/othscc3p1) | Mock CCC | 5p
 - [ ] `bts17p3` — [Back To School '17: Physics](https://dmoj.ca/problem/bts17p3) | Seasonal | 7p
 - [ ] `gcj10r1aa` — [Google Code Jam '10 Round 1A Problem A - Rotate](https://dmoj.ca/problem/gcj10r1aa) | Google Code Jam | 7p
 - [ ] `nccc1j5s3` — [Mock CCC '18 Contest 1 J5/S3 - A Simulation Problem](https://dmoj.ca/problem/nccc1j5s3) | Mock CCC | 7p
