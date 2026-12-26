@@ -16,9 +16,9 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | **Canadian Computing Competition (CCC)** | 6 |
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
-| **Mock CCC** | 2 |
+| **Mock CCC** | 3 |
 | **Other / Uncategorized** | 1 |
-| **Total Solved** | **11** |
+| **Total Solved** | **12** |
 
 ---
 
@@ -34,6 +34,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | `ccc25j1` | [Roller Coaster Ride](https://dmoj.ca/problem/ccc25j1) | CCC '25 Junior | [ccc25j1_roller_coaster_ride.py](ccc/ccc25j1_roller_coaster_ride.py) | Python 3 |
 | `ccc25j2` | [Donut Shop](https://dmoj.ca/problem/ccc25j2) | CCC '25 Junior | [ccc25j2_donut_shop.py](ccc/ccc25j2_donut_shop.py) | Python 3 |
 | `geometry1` | [Troubling Triangles](https://dmoj.ca/problem/geometry1) | Uncategorized | [Troubling_Triangles.py](Other/Troubling_Triangles.py) | Python 3 |
+| `nccc2j4s2` | [A Geometry Problem](https://dmoj.ca/problem/nccc2j4s2) | Mock CCC '18 Contest 2 J4/S2 | [nccc2j4s2_a_geometry_problem.py](mock_ccc/nccc2j4s2_a_geometry_problem.py) | Python 3 |
 | `othscc3p1` | [The 5th Laboratory](https://dmoj.ca/problem/othscc3p1) | OTHS Coding Competition 3 (Mock CCC) | [othscc3p1.cpp](mock_ccc/othscc3p1.cpp) | C++ |
 | `sac22cc4jp2` | [Obligatory Geometry Problem](https://dmoj.ca/problem/sac22cc4jp2) | SAC '22 Code Challenge 4 Junior (Mock CCC) | [C++](mock_ccc/sac22cc4jp2_obligatory_geometry_problem.cpp) / [Python](mock_ccc/sac22cc4jp2_obligatory_geometry_problem.py) | C++ / Python 3 |
 | `waterloo_f22_c` | Squaring the Triangle | Waterloo Local Fall 2022 | [waterloo_fall2022_c_squaring_the_triangle.py](waterloo/waterloo_fall2022_c_squaring_the_triangle.py) | Python 3 |
