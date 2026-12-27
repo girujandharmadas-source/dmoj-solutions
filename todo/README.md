@@ -11,7 +11,7 @@ Unsolved problems queued for practice (excluding already-solved `ccc07s1`, `ccc1
 - [ ] `ccc08s1` — [CCC '08 S1 - It's Cold Here!](https://dmoj.ca/problem/ccc08s1) | CCC | 3p
 - [ ] `ccc12s1` — [CCC '12 S1 - Don't pass me the ball!](https://dmoj.ca/problem/ccc12s1) | CCC | 3p
 - [ ] `ccc15s1` — [CCC '15 S1 - Zero That Out](https://dmoj.ca/problem/ccc15s1) | CCC | 3p
-- [ ] `ccc15s2` — [CCC '15 S2 - Jerseys](https://dmoj.ca/problem/ccc15s2) | CCC | 5p
+- [x] `ccc15s2` — [CCC '15 S2 - Jerseys](https://dmoj.ca/problem/ccc15s2) | CCC | 5p
 - [ ] `ccc16s1` — [CCC '16 S1 - Ragaman](https://dmoj.ca/problem/ccc16s1) | CCC | 3p
 - [ ] `ccc17s1` — [CCC '17 S1 - Sum Game](https://dmoj.ca/problem/ccc17s1) | CCC | 3p
 - [ ] `ccc18s1` — [CCC '18 S1 - Voronoi Villages](https://dmoj.ca/problem/ccc18s1) | CCC | 3p
