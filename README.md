@@ -13,13 +13,13 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 
 | Category / Contest | Count |
 | :--- | :---: |
-| **Canadian Computing Competition (CCC)** | 7 |
+| **Canadian Computing Competition (CCC)** | 8 |
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
 | **Mock CCC** | 3 |
 | **DMOPC** | 1 |
 | **Other / Uncategorized** | 1 |
-| **Total Solved** | **14** |
+| **Total Solved** | **15** |
 
 ---
 
@@ -33,6 +33,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | `ccc15s2` | [Jerseys](https://dmoj.ca/problem/ccc15s2) | CCC '15 Senior | [ccc15s2_jerseys.cpp](ccc/ccc15s2_jerseys.cpp) | C++ |
 | `ccc18j3` | [Are we there yet?](https://dmoj.ca/problem/ccc18j3) | CCC '18 Junior | [ccc18j3_are_we_there_yet.py](ccc/ccc18j3_are_we_there_yet.py) | Python 3 |
 | `ccc19s1` | [Flipper](https://dmoj.ca/problem/ccc19s1) | CCC '19 Senior | [ccc19s1_flipper.py](ccc/ccc19s1_flipper.py) | Python 3 |
+| `ccc21s3` | [Lunch Concert](https://dmoj.ca/problem/ccc21s3) | CCC '21 Senior | [ccc21s3_lunch_concert.py](ccc/ccc21s3_lunch_concert.py) | Python 3 |
 | `ccc25j1` | [Roller Coaster Ride](https://dmoj.ca/problem/ccc25j1) | CCC '25 Junior | [ccc25j1_roller_coaster_ride.py](ccc/ccc25j1_roller_coaster_ride.py) | Python 3 |
 | `ccc25j2` | [Donut Shop](https://dmoj.ca/problem/ccc25j2) | CCC '25 Junior | [ccc25j2_donut_shop.py](ccc/ccc25j2_donut_shop.py) | Python 3 |
 | `dmopc15c6p3` | [Harvest](https://dmoj.ca/problem/dmopc15c6p3) | DMOPC '15 Contest 6 | [dmopc15c6p3_harvest.py](Other/dmopc15c6p3_harvest.py) | Python 3 |
