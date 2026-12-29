@@ -14,15 +14,16 @@ def main():
     n = next(data)
     q = next(data)
     target = next(data)
-
+    if target == 0:
+        print(0)
+        return
     diff = [0] * (n + 2)
+    diff[1] = q
     for _ in range(q):
         left = next(data)
         right = next(data)
-        value = next(data)
-        diff[left] += value
-        diff[right + 1] -= value
-
+        diff[left] -= 1
+        diff[right + 1] += 1
     final_arr = list(accumulate(diff))[1:n + 1]
 
     left = 0
