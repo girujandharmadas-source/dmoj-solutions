@@ -17,8 +17,9 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
 | **Mock CCC** | 3 |
+| **DMOPC** | 1 |
 | **Other / Uncategorized** | 1 |
-| **Total Solved** | **13** |
+| **Total Solved** | **14** |
 
 ---
 
@@ -34,6 +35,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | `ccc19s1` | [Flipper](https://dmoj.ca/problem/ccc19s1) | CCC '19 Senior | [ccc19s1_flipper.py](ccc/ccc19s1_flipper.py) | Python 3 |
 | `ccc25j1` | [Roller Coaster Ride](https://dmoj.ca/problem/ccc25j1) | CCC '25 Junior | [ccc25j1_roller_coaster_ride.py](ccc/ccc25j1_roller_coaster_ride.py) | Python 3 |
 | `ccc25j2` | [Donut Shop](https://dmoj.ca/problem/ccc25j2) | CCC '25 Junior | [ccc25j2_donut_shop.py](ccc/ccc25j2_donut_shop.py) | Python 3 |
+| `dmopc15c6p3` | [Harvest](https://dmoj.ca/problem/dmopc15c6p3) | DMOPC '15 Contest 6 | [dmopc15c6p3_harvest.py](Other/dmopc15c6p3_harvest.py) | Python 3 |
 | `geometry1` | [Troubling Triangles](https://dmoj.ca/problem/geometry1) | Uncategorized | [Troubling_Triangles.py](Other/Troubling_Triangles.py) | Python 3 |
 | `nccc2j4s2` | [A Geometry Problem](https://dmoj.ca/problem/nccc2j4s2) | Mock CCC '18 Contest 2 J4/S2 | [nccc2j4s2_a_geometry_problem.py](mock_ccc/nccc2j4s2_a_geometry_problem.py) | Python 3 |
 | `othscc3p1` | [The 5th Laboratory](https://dmoj.ca/problem/othscc3p1) | OTHS Coding Competition 3 (Mock CCC) | [othscc3p1.cpp](mock_ccc/othscc3p1.cpp) | C++ |
