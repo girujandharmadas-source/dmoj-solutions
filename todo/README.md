@@ -33,7 +33,7 @@ Unsolved problems queued for practice (excluding already-solved `ccc07s1`, `ccc1
 - [ ] `ccc06s1` — [CCC '06 S1 - Maternity](https://dmoj.ca/problem/ccc06s1) | CCC | 5p
 - [ ] `ccc06s2` — [CCC '06 S2 - Attack of the CipherTexts](https://dmoj.ca/problem/ccc06s2) | CCC | 5p
 - [ ] `ccc07s2` — [CCC '07 S2 - Boxes](https://dmoj.ca/problem/ccc07s2) | CCC | 5p
-- [ ] `ccc08s2` — [CCC '08 S2 - Pennies in the Ring](https://dmoj.ca/problem/ccc08s2) | CCC | 5p
+- [x] `ccc08s2` — [CCC '08 S2 - Pennies in the Ring](https://dmoj.ca/problem/ccc08s2) | CCC | 5p
 - [ ] `ccc09s1` — [CCC '09 S1 - Cool Numbers](https://dmoj.ca/problem/ccc09s1) | CCC | 5p
 - [ ] `ccc09s2` — [CCC '09 S2 - Lights Going On and Off](https://dmoj.ca/problem/ccc09s2) | CCC | 10p
 - [ ] `ccc10s1` — [CCC '10 S1 - Computer Purchase](https://dmoj.ca/problem/ccc10s1) | CCC | 5p

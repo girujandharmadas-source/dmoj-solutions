@@ -13,13 +13,13 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 
 | Category / Contest | Count |
 | :--- | :---: |
-| **Canadian Computing Competition (CCC)** | 8 |
+| **Canadian Computing Competition (CCC)** | 9 |
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
 | **Mock CCC** | 3 |
 | **DMOPC** | 1 |
 | **Other / Uncategorized** | 1 |
-| **Total Solved** | **15** |
+| **Total Solved** | **16** |
 
 ---
 
@@ -29,6 +29,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | :--- | :--- | :--- | :---: | :---: |
 | `aac3p1` | [Monkey Shopping](https://dmoj.ca/problem/aac3p1) | An Animal Contest 3 | [aac3p1_monkey_shopping.py](aac/aac3p1_monkey_shopping.py) | Python 3 |
 | `ccc07s1` | [Federal Voting Age](https://dmoj.ca/problem/ccc07s1) | CCC '07 Senior | [ccc07s1_federal_voting_age.py](ccc/ccc07s1_federal_voting_age.py) | Python 3 |
+| `ccc08s2` | [Pennies in the Ring](https://dmoj.ca/problem/ccc08s2) | CCC '08 Senior | [ccc08s2_pennies_in_the_ring.py](ccc/ccc08s2_pennies_in_the_ring.py) | Python 3 |
 | `ccc11s2` | [Multiple Choice](https://dmoj.ca/problem/ccc11s2) | CCC '11 Senior | [ccc11s2_multiple_choice.py](ccc/ccc11s2_multiple_choice.py) | Python 3 |
 | `ccc15s2` | [Jerseys](https://dmoj.ca/problem/ccc15s2) | CCC '15 Senior | [ccc15s2_jerseys.cpp](ccc/ccc15s2_jerseys.cpp) | C++ |
 | `ccc18j3` | [Are we there yet?](https://dmoj.ca/problem/ccc18j3) | CCC '18 Junior | [ccc18j3_are_we_there_yet.py](ccc/ccc18j3_are_we_there_yet.py) | Python 3 |
