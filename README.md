@@ -13,13 +13,13 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 
 | Category / Contest | Count |
 | :--- | :---: |
-| **Canadian Computing Competition (CCC)** | 10 |
+| **Canadian Computing Competition (CCC)** | 11 |
 | **An Animal Contest (AAC)** | 1 |
 | **Waterloo Local Contests** | 1 |
 | **Mock CCC** | 3 |
 | **DMOPC** | 1 |
 | **Other / Uncategorized** | 2 |
-| **Total Solved** | **18** |
+| **Total Solved** | **19** |
 
 ---
 
@@ -38,6 +38,7 @@ Solutions to competitive programming problems on [DMOJ: Modern Online Judge](htt
 | `ccc21s3` | [Lunch Concert](https://dmoj.ca/problem/ccc21s3) | CCC '21 Senior | [ccc21s3_lunch_concert.py](ccc/ccc21s3_lunch_concert.py) | Python 3 |
 | `ccc25j1` | [Roller Coaster Ride](https://dmoj.ca/problem/ccc25j1) | CCC '25 Junior | [ccc25j1_roller_coaster_ride.py](ccc/ccc25j1_roller_coaster_ride.py) | Python 3 |
 | `ccc25j2` | [Donut Shop](https://dmoj.ca/problem/ccc25j2) | CCC '25 Junior | [ccc25j2_donut_shop.py](ccc/ccc25j2_donut_shop.py) | Python 3 |
+| `ccc25j3` | [Product Codes](https://dmoj.ca/problem/ccc25j3) | CCC '25 Junior | [ccc25j3_product_codes.py](ccc/ccc25j3_product_codes.py) | Python 3 |
 | `dmopc15c6p3` | [Harvest](https://dmoj.ca/problem/dmopc15c6p3) | DMOPC '15 Contest 6 | [dmopc15c6p3_harvest.py](Other/dmopc15c6p3_harvest.py) | Python 3 |
 | `dpa` | [Frog 1](https://dmoj.ca/problem/dpa) | Educational DP Contest AtCoder | [dpa_frog1.py](Other/dpa_frog1.py) | Python 3 |
 | `geometry1` | [Troubling Triangles](https://dmoj.ca/problem/geometry1) | Uncategorized | [Troubling_Triangles.py](Other/Troubling_Triangles.py) | Python 3 |

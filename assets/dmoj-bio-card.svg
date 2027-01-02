@@ -11,14 +11,14 @@
   <text x="4" y="130" fill="#222222" font-size="18" font-weight="700" font-family="'Lato', 'Segoe UI', Arial, sans-serif">Current Goals &amp; Progress</text>
   <line x1="4" y1="137" x2="716" y2="137" stroke="#cccccc" stroke-width="1"/>
   <text x="16" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
-  <text x="30" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Total Solved:</tspan> 18 (105.0 pts | 86.8 pp)</text>
+  <text x="30" y="158" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Total Solved:</tspan> 19 (110.0 pts | 89.5 pp)</text>
   <text x="16" y="180" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="180" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">CCC Senior (S1 &amp; S2):</tspan> 5 / 54 solved (49 remaining across 2000–2026)</text>
   <text x="36" y="202" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">◦</text>
   <text x="50" y="202" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Cleared:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">ccc07s1, ccc08s2, ccc11s2, ccc15s2, ccc19s1</tspan></text>
   <text x="16" y="224" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="224" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">Other Cleared:</tspan> <tspan font-family="'Consolas', 'Courier New', monospace" font-size="13" fill="#222222">aac3p1, ccc10j5, ccc18j3, ccc21s3, ccc25j1, ccc25j2,</tspan></text>
-  <text x="30" y="246" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">dmopc15c6p3, dpa, geometry1, nccc2j4s2, othscc3p1, sac22cc4jp2,</text>
+  <text x="30" y="246" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">ccc25j3, dmopc15c6p3, dpa, geometry1, nccc2j4s2, othscc3p1, sac22cc4jp2,</text>
   <text x="30" y="268" fill="#222222" font-size="13" font-family="'Consolas', 'Courier New', monospace">waterloo2022fc</text>
   <text x="16" y="290" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif">•</text>
   <text x="30" y="290" fill="#333333" font-size="14" font-family="'Lato', 'Segoe UI', Arial, sans-serif"><tspan font-weight="700" fill="#222222">CCO (Canadian Computing Olympiad):</tspan> In progress</text>
